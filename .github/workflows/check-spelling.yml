@@ -1,0 +1,11 @@
+name: Check spelling
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  spelling:
+    uses: ./.github/workflows/typos.yml
