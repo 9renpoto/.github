@@ -1,0 +1,16 @@
+name: Task
+description: Describe a task and its expected outcome.
+projects: ["9renpoto/3"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: What needs to be done and why?
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: How will you know the task is complete?
