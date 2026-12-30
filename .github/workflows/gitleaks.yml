@@ -4,8 +4,9 @@ on:
   workflow_call:
     inputs:
       use-slim:
-        description: Use ubuntu-slim instead of ubuntu-latest.
-        required: true
+        description: Use ubuntu-slim by default. Set to false only when compatibility requires ubuntu-latest.
+        required: false
+        default: true
         type: boolean
 
 permissions:
